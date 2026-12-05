@@ -2,16 +2,17 @@
 
 import { useEffect, useRef } from "react"
 import { Button } from "@/components/ui/button"
-import { Code2, Zap, ArrowRight, Flame } from "lucide-react"
+import { BarChart3, Database, Workflow, Zap, ArrowRight, Flame } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 
 export function Services() {
   const { t } = useLanguage()
   const servicesData = t("services.items")
   const services = [
-    { ...servicesData[0], icon: Code2, tools: ["Figma", "HTML", "CSS", "JavaScript", "React", "UX/UI"], badge: "Mais procurado" },
-    { ...servicesData[1], icon: Zap, tools: ["n8n", "WhatsApp API", "Agentes de IA", "Google Agenda", "Supabase"], badge: t("services.most_requested") },
-    { ...servicesData[2], icon: Code2, tools: ["HTML/CSS", "JavaScript", "React", "Figma", "Responsivo", "GitHub"], badge: "Alta Conversão" },
+    { ...servicesData[0], icon: BarChart3, tools: ["Pesquisa de Mercado", "Pricing", "Benchmarking", "KPIs", "Índice de Competitividade"], badge: "Foco principal" },
+    { ...servicesData[1], icon: Zap, tools: ["n8n", "Agentes de IA", "WhatsApp", "APIs", "Webhooks"], badge: t("services.most_requested") },
+    { ...servicesData[2], icon: Database, tools: ["Pareamento de SKUs", "Auditoria", "Padronização", "Saneamento", "Data Quality"], badge: "" },
+    { ...servicesData[3], icon: Workflow, tools: ["APIs REST", "PostgreSQL", "Supabase", "Google Sheets", "Integrações"], badge: "" },
   ]
   const ref = useRef<HTMLDivElement>(null)
 
@@ -53,7 +54,7 @@ export function Services() {
         </div>
 
         {/* Services Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
           {services.map((service: any, index: number) => (
             <div
               key={index}

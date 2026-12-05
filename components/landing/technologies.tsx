@@ -4,16 +4,16 @@ import { useEffect, useRef } from "react"
 import { useLanguage } from "@/context/LanguageContext"
 
 const technologies = [
-  { name: "Figma", icon: "./icons/icons8-figma-48.png" },
-  { name: "HTML5", icon: "./icons/icons8-html-5-48.png" },
-  { name: "CSS3", icon: "./icons/icons8-css3-48.png" },
-  { name: "JavaScript", icon: "./icons/icons8-js-48.png" },
-  { name: "GitHub", icon: "./icons/icons8-github-2-50.png" },
+  { name: "Excel", badge: "XL" },
+  { name: "Google Sheets", badge: "GS" },
+  { name: "SQL", badge: "SQL" },
+  { name: "PostgreSQL", badge: "PG" },
+  { name: "Power BI", badge: "BI" },
+  { name: "Python", badge: "Py" },
   { name: "n8n", icon: "./icons/n8n-color.png" },
-  { name: "WhatsApp API", icon: "./icons/icons8-whatsapp-48.png" },
+  { name: "APIs REST", badge: "API" },
   { name: "Supabase", icon: "https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-icon.png" },
-  { name: "Claude", icon: "./icons/icons8-claude-ai-16.png" },
-  { name: "Gemini", icon: "./icons/icons8-gemeos-ai-16.png" },
+  { name: "LLMs: Claude, GPT, Gemini", badge: "IA" },
 ]
 
 export function Technologies() {

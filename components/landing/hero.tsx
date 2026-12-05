@@ -194,22 +194,22 @@ export function Hero() {
 
           {/* Right - Visual */}
           <div className="relative flex justify-center order-first lg:order-last">
-            <div className="profile-stage" aria-label="Gustavo Dias — Web Designer e Automações com IA">
+            <div className="profile-stage" aria-label="Gustavo Dias — Inteligência de Mercado e Automação com IA">
               <div className="profile-glow" aria-hidden="true" />
               <div className="profile-grid" aria-hidden="true" />
               <div className="profile-ring profile-ring-one" aria-hidden="true" />
               <div className="profile-ring profile-ring-two" aria-hidden="true" />
               <div className="profile-card">
                 <div className="profile-card-topline">
-                  <span className="profile-status"><span className="profile-status-dot" /> Disponível para projetos</span>
-                  <span className="profile-index">WEB DESIGN</span>
+                  <span className="profile-status"><span className="profile-status-dot" /> Buscando oportunidade júnior</span>
+                  <span className="profile-index">MERCADO & DADOS</span>
                 </div>
                 <div className="profile-portrait-wrap">
                   <Image src={`${assetPath}/foto-gustavo.png`} alt="Gustavo Dias usando terno e gravata" fill priority sizes="(max-width: 1024px) 72vw, 420px" className="profile-portrait" />
                 </div>
                 <div className="profile-card-footer">
                   <div>
-                    <p className="profile-eyebrow">WEB DESIGN + IA</p>
+                    <p className="profile-eyebrow">PRICING + DADOS</p>
                     <p className="profile-name">Gustavo Dias</p>
                   </div>
                   <span className="profile-arrow" aria-hidden="true"><ArrowRight /></span>
@@ -217,10 +217,10 @@ export function Hero() {
               </div>
               <div className="profile-float profile-float-n8n"><img src={`${assetPath}/icons/n8n-color.png`} alt="" /> n8n</div>
               <div className="profile-float profile-float-ai"><img src={`${assetPath}/icons/ai-agent.png`} alt="" /> AI Agents</div>
-<div className="profile-float profile-float-web"><img src={`${assetPath}/icons/icons8-figma-48.png`} alt="" /> Figma</div>
-  <div className="profile-float profile-float-code"><img src={`${assetPath}/icons/icons8-html-5-48.png`} alt="" /> HTML / CSS</div>
-  <div className="profile-float profile-float-js"><img src={`${assetPath}/icons/icons8-js-48.png`} alt="" /> JavaScript</div>
-  <div className="profile-float profile-float-react"><img src="https://img.icons8.com/color/48/react-native.png" alt="Ícone React" width="20" height="20" /> React</div>
+              <div className="profile-float profile-float-web"><span className="font-mono text-[10px] font-bold">BI</span> Power BI</div>
+              <div className="profile-float profile-float-code"><span className="font-mono text-[10px] font-bold">SKU</span> Pareamento de produtos</div>
+              <div className="profile-float profile-float-js"><span className="font-mono text-[10px] font-bold">XL</span> Excel & Sheets</div>
+              <div className="profile-float profile-float-bi"><span className="font-mono text-[10px] font-bold">SQL</span> PostgreSQL</div>
 
             </div>
           </div>
