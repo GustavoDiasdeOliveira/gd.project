@@ -4,12 +4,11 @@ import { useEffect, useRef } from "react"
 import { useLanguage } from "@/context/LanguageContext"
 
 const technologies = [
-  { name: "Excel", badge: "XL" },
-  { name: "Google Sheets", badge: "GS" },
-  { name: "SQL", badge: "SQL" },
-  { name: "PostgreSQL", badge: "PG" },
-  { name: "Power BI", badge: "BI" },
-  { name: "Python", badge: "Py" },
+  { name: "Power BI", icon: "./icons/power-bi.png" },
+  { name: "Excel", icon: "https://thesvg.org/icons/microsoft-excel/default.svg" },
+  { name: "Google Sheets", icon: "./icons/icons8-google-sheets-48.png" },
+  { name: "SQL / PostgreSQL", icon: "https://thesvg.org/icons/postgresql/default.svg" },
+  { name: "Python", icon: "./icons/icons8-python-48.png" },
   { name: "n8n", icon: "./icons/n8n-color.png" },
   { name: "APIs REST", badge: "API" },
   { name: "Supabase", icon: "https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-icon.png" },

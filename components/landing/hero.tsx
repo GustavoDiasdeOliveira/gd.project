@@ -23,8 +23,8 @@ export function Hero() {
     setTimeout(() => {
       const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
       const link = document.createElement('a');
-      link.href = `${basePath}/Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx`;
-      link.download = 'Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx';
+      link.href = `${basePath}/Curriculo_Gustavo_Dados_e_LowCode.docx`;
+      link.download = 'Curriculo_Gustavo_Dados_e_LowCode.docx';
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -162,15 +162,6 @@ export function Hero() {
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a
-                  href="https://www.figma.com/@guuh_dias"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-full glass hover:bg-primary/20 transition-colors"
-                  aria-label="Perfil no Figma"
-                >
-                  <img src={`${assetPath}/icons/icons8-figma-48.png`} alt="" className="w-5 h-5 object-contain" />
-                </a>
-                <a
                   href="https://github.com/GustavoDiasdeOliveira"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -209,18 +200,18 @@ export function Hero() {
                 </div>
                 <div className="profile-card-footer">
                   <div>
-                    <p className="profile-eyebrow">PRICING + DADOS</p>
+                    <p className="profile-eyebrow">PRICING + AUTOMAÇÕES INTELIGENTES</p>
                     <p className="profile-name">Gustavo Dias</p>
                   </div>
                   <span className="profile-arrow" aria-hidden="true"><ArrowRight /></span>
                 </div>
               </div>
               <div className="profile-float profile-float-n8n"><img src={`${assetPath}/icons/n8n-color.png`} alt="" /> n8n</div>
-              <div className="profile-float profile-float-ai"><img src={`${assetPath}/icons/ai-agent.png`} alt="" /> AI Agents</div>
-              <div className="profile-float profile-float-web"><span className="font-mono text-[10px] font-bold">BI</span> Power BI</div>
-              <div className="profile-float profile-float-code"><span className="font-mono text-[10px] font-bold">SKU</span> Pareamento de produtos</div>
-              <div className="profile-float profile-float-js"><span className="font-mono text-[10px] font-bold">XL</span> Excel & Sheets</div>
-              <div className="profile-float profile-float-bi"><span className="font-mono text-[10px] font-bold">SQL</span> PostgreSQL</div>
+              <div className="profile-float profile-float-ai"><img src={`${assetPath}/icons/ai-agent.png`} alt="" /> Agentes de IA</div>
+              <div className="profile-float profile-float-web"><img src={`${assetPath}/icons/power-bi.png`} alt="" /> Power BI</div>
+              <div className="profile-float profile-float-code"><img src="https://thesvg.org/icons/microsoft-excel/default.svg" alt="" /> Excel</div>
+              <div className="profile-float profile-float-js"><img src={`${assetPath}/icons/icons8-google-sheets-48.png`} alt="" /> Google Sheets</div>
+              <div className="profile-float profile-float-react"><img src="https://thesvg.org/icons/postgresql/default.svg" alt="" /> SQL</div>
 
             </div>
           </div>

@@ -12,12 +12,12 @@
   "about": {
     "title_part1": "Quem é o",
     "title_highlight": "Gustavo?",
-    "description_1": "Graduando em Ciência da Computação com experiência em Inteligência de Mercado, pricing, pesquisa competitiva e qualidade de dados.",
-    "description_2": "Atuei na Zukkin com pesquisa e monitoramento de preços, benchmarking, pareamento de SKUs e saneamento de bases de concorrência. Meu foco é apoiar decisões comerciais com dados consistentes, KPIs confiáveis e identificação de anomalias.\n\nNa Mar Brasil, desenvolvo e monitoro automações low-code com n8n, APIs e bancos de dados, além de um painel para acompanhar workflows em produção. Também crio agentes de IA e integrações para projetos freelance.",
+    "description_1": "Concluí o Bacharelado em Ciência da Computação; meu diploma está previsto para janeiro de 2027. Tenho experiência em Inteligência de Mercado, análise de preços e qualidade de dados.",
+    "description_2": "Na Zukkin, pesquisei e acompanhei preços de concorrentes, comparei produtos e organizei bases de dados para apoiar decisões de preço. Na Mar Brasil, crio automações com n8n, APIs e bancos de dados e acompanho seus resultados em um painel. Também desenvolvo agentes de IA e integrações em projetos freelance.",
     "highlights": [
-      "Inteligência de Mercado, pesquisa competitiva e benchmarking de preços",
-      "Pricing, Índice de Competitividade e KPIs comerciais",
-      "Qualidade de dados: pareamento de SKUs, auditoria e saneamento de bases",
+      "Pesquisa de mercado e comparação de preços de concorrentes",
+      "Pricing e indicadores para decisões comerciais",
+      "Organização, conferência e correção de bases de dados",
       "Excel, Google Sheets, SQL e PostgreSQL; Power BI e Python em desenvolvimento",
       "Automações com IA e n8n para processos e projetos freelance",
       "APIs REST, Webhooks, Supabase e integração entre sistemas"
@@ -36,7 +36,7 @@
       "Criando automações low-code com n8n",
       "Integrando APIs, dados e agentes de IA"
     ],
-    "description": "Analista júnior de Inteligência de Mercado com experiência em pricing, benchmarking e qualidade de dados. Também desenvolvo automações com IA e n8n para projetos freelance e oportunidades júnior.",
+    "description": "Analista júnior de Inteligência de Mercado com experiência em pricing, pesquisa de preços e qualidade de dados. Também desenvolvo automações com IA e n8n para projetos freelance e oportunidades júnior.",
     "cta_projects": "Ver meus projetos",
     "cta_cv": "Download CV",
     "cv_downloading": "Baixando...",
@@ -56,7 +56,7 @@
     "items": [
       {
         "title": "Inteligência de Mercado & Pricing",
-        "description": "Pesquisa e monitoramento de preços, análise competitiva, benchmarking, indicadores de competitividade e apoio a decisões comerciais com dados confiáveis.",
+        "description": "Pesquisa e acompanhamento dos preços de concorrentes, comparação de produtos e indicadores para apoiar decisões comerciais.",
         "cta": "Vamos conversar"
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "title": "Qualidade e Preparação de Dados",
-        "description": "Pareamento de SKUs, auditoria, padronização e saneamento de bases, remoção de duplicidades e identificação de anomalias antes da análise.",
+        "description": "Conferência, organização e correção de dados, remoção de duplicidades e identificação de valores fora do padrão antes da análise.",
         "cta": "Quero melhorar meus dados"
       },
       {
@@ -129,11 +129,11 @@
     "steps": [
       {
         "title": "Inteligência de Mercado",
-        "description": "Experiência real com pesquisa competitiva, monitoramento de preços, benchmarking e indicadores de competitividade."
+        "description": "Experiência com pesquisa de mercado, acompanhamento dos preços de concorrentes e indicadores para apoiar decisões comerciais."
       },
       {
         "title": "Qualidade de Dados",
-        "description": "Pareamento de SKUs, auditoria, padronização e saneamento de bases para análises e decisões comerciais confiáveis."
+        "description": "Conferência, organização e correção de bases de dados para análises e decisões comerciais confiáveis."
       },
       {
         "title": "Automação com IA como diferencial",
@@ -180,13 +180,13 @@
         "company": "Zukkin Inteligência de Preços",
         "role": "Estagiário de Qualidade e Inteligência de Mercado",
         "period": "2024 — 2025",
-        "description": "Pesquisei e monitorei preços da concorrência no varejo para análises de pricing e benchmarking. Fiz pareamento de SKUs considerando marca, embalagem e especificações; saneei bases de dados, corrigi inconsistências e identifiquei anomalias de preço e matches incorretos para garantir a confiabilidade dos KPIs e do Índice de Competitividade. Também desenvolvi o ZBOT, chatbot interno em n8n com interface web, para apoiar suporte operacional e onboarding.",
+        "description": "Pesquisei e acompanhei preços de concorrentes no varejo para apoiar decisões de preço. Comparei produtos considerando marca, embalagem e características; organizei e corrigi bases de dados e identifiquei preços fora do padrão. Também desenvolvi o ZBOT, chatbot interno em n8n com interface web, para apoiar o suporte e a integração de novos colaboradores.",
         "tags": [
           "Pesquisa de Mercado",
           "Pricing",
-          "Benchmarking",
-          "Pareamento de SKUs",
-          "Data Quality",
+          "Comparação de produtos",
+          "Organização de dados",
+          "Qualidade de dados",
           "ZBOT / n8n"
         ]
       }
@@ -256,19 +256,19 @@
         "items": [
           "Pesquisa de Mercado",
           "Análise Competitiva",
-          "Benchmarking de Preços",
-          "Índice de Competitividade",
-          "KPIs Comerciais"
+          "Comparação de preços",
+          "Indicadores comerciais",
+          "KPIs"
         ]
       },
       {
         "name": "Qualidade e Análise de Dados",
         "icon": "Code2",
         "items": [
-          "Pareamento de SKUs",
+          "Conferência de produtos",
           "Auditoria e Validação",
           "Saneamento e Padronização",
-          "Detecção de Anomalias",
+          "Detecção de valores fora do padrão",
           "Excel e Google Sheets",
           "SQL / PostgreSQL",
           "Power BI e Python (em desenvolvimento)"
@@ -295,6 +295,16 @@
           "Docker e n8n self-hosted",
           "Documentação de processos",
           "Suporte de TI e gestão de ativos"
+        ]
+      },
+      {
+        "name": "Web Design e Front-end",
+        "icon": "Layout",
+        "items": [
+          "Figma e UX/UI",
+          "HTML, CSS e JavaScript",
+          "React e Next.js",
+          "Criação de sites e interfaces responsivas"
         ]
       }
     ]

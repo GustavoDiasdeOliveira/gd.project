@@ -9,9 +9,9 @@ export function Services() {
   const { t } = useLanguage()
   const servicesData = t("services.items")
   const services = [
-    { ...servicesData[0], icon: BarChart3, tools: ["Pesquisa de Mercado", "Pricing", "Benchmarking", "KPIs", "Índice de Competitividade"], badge: "Foco principal" },
+    { ...servicesData[0], icon: BarChart3, tools: ["Pesquisa de Mercado", "Pricing", "Comparação de preços", "KPIs", "Índice de Competitividade"], badge: "Foco principal" },
     { ...servicesData[1], icon: Zap, tools: ["n8n", "Agentes de IA", "WhatsApp", "APIs", "Webhooks"], badge: t("services.most_requested") },
-    { ...servicesData[2], icon: Database, tools: ["Pareamento de SKUs", "Auditoria", "Padronização", "Saneamento", "Data Quality"], badge: "" },
+    { ...servicesData[2], icon: Database, tools: ["Conferência de produtos", "Auditoria", "Padronização", "Saneamento", "Qualidade de dados"], badge: "" },
     { ...servicesData[3], icon: Workflow, tools: ["APIs REST", "PostgreSQL", "Supabase", "Google Sheets", "Integrações"], badge: "" },
   ]
   const ref = useRef<HTMLDivElement>(null)
