@@ -12,19 +12,17 @@ export function About() {
   const [isDownloading, setIsDownloading] = useState(false)
 
   const handleDownload = () => {
-    if (isDownloading) return;
-    setIsDownloading(true);
-    
-    setTimeout(() => {
-      const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-      const link = document.createElement('a');
-      link.href = `${basePath}/Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx`;
-      link.download = 'Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      setIsDownloading(false);
-    }, 3000);
+    if (isDownloading) return
+    setIsDownloading(true)
+
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || (process.env.NODE_ENV === "production" ? "/gd.project" : "")
+    const link = document.createElement("a")
+    link.href = `${basePath}/curriculo-gustavo-unificado.pdf`
+    link.download = "curriculo-gustavo-unificado.pdf"
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
+    setTimeout(() => setIsDownloading(false), 700)
   }
 
   useEffect(() => {

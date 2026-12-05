@@ -88,9 +88,11 @@
   "landing": "Landing Pages",
   "automation": "n8n & IA",
   "data": "UX/UI",
-  "web": "Web Design",
+  "web": "Web Designer",
+  "market_intelligence": "Inteligência de Mercado",
+  "filter_aria": "Filtrar projetos",
   "apps": "Apps / Dados",
-    "view_project": "Ver projeto",
+  "view_project": "Ver projeto",
     "more_projects": "Ver todos os projetos"
   },
   "contact": {
