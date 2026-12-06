@@ -64,8 +64,9 @@ export function Projects({ projects }: { projects: Project[] }) {
   const assetPath = process.env.NODE_ENV === "production" ? "/gd.project" : ""
   const categories = [
     { value: "all", label: t("projects.all") },
-    { value: "market-intelligence", label: t("projects.market_intelligence") },
     { value: "n8n-ai", label: t("projects.automation") },
+    { value: "web-design", label: t("projects.web") },
+    { value: "market-intelligence", label: t("projects.market_intelligence") },
   ]
   const [activeCategory, setActiveCategory] = useState("all")
   const [visibleCount, setVisibleCount] = useState(4)

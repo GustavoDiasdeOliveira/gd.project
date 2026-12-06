@@ -109,10 +109,7 @@ export function Hero() {
                 <Link href="#projetos">{t("hero.cta_projects")}<ArrowRight className="w-4 h-4" /></Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="w-full sm:w-auto gap-2 border-primary/30 hover:bg-primary/10">
-                <a href={`${assetPath}/Curriculo_Gustavo_Inteligencia_de_Mercado.pdf`} download="CV-Gustavo-Inteligencia-de-Mercado.pdf"><Download className="w-4 h-4" />{t("hero.cta_cv_mi")}</a>
-              </Button>
-              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto gap-2 border-primary/30 hover:bg-primary/10">
-                <a href={`${assetPath}/Curriculo_Gustavo_Unificado_2026.pdf`} download="CV-Gustavo-Unificado.pdf"><Download className="w-4 h-4" />{t("hero.cta_cv")}</a>
+                <a href={`${assetPath}/Curriculo_Gustavo_Unificado.pdf`} download="Curriculo_Gustavo_Unificado.pdf"><Download className="w-4 h-4" />{t("hero.cta_cv")}</a>
               </Button>
               <Button asChild variant="ghost" size="lg" className="w-full sm:w-auto gap-2">
                 <a href={`https://wa.me/5513991895950?text=${encodeURIComponent(t("whatsapp.message"))}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="w-4 h-4" />Falar no WhatsApp</a>

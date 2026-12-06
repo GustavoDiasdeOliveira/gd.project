@@ -27,8 +27,8 @@
   },
   "hero": {
     "badge": "Disponível para vagas júnior — Remoto/Híbrido",
-    "title_part1": "Analista de Inteligência de Mercado",
-    "title_highlight": "| Pricing — que automatiza dados com n8n e IA",
+    "title_part1": "Inteligência de Mercado",
+    "title_highlight": "& Automação com IA",
     "typing": [
       "70% Inteligência de Mercado e Pricing",
       "30% Automação com IA e n8n"
@@ -82,12 +82,12 @@
     "title_part1": "Projetos de",
     "title_highlight": "Mercado e Automação",
     "subtitle": "Inteligência de Mercado é meu foco principal (70%); automação com IA complementa minha atuação (30%).",
-    "all": "Ver tudo",
+    "all": "Todos",
     "landing": "Landing Pages",
-    "automation": "Só Automação",
+    "automation": "n8n & IA",
     "data": "UX/UI",
     "web": "Web Design",
-    "market_intelligence": "Só MI",
+    "market_intelligence": "Inteligência de Mercado",
     "filter_aria": "Filtrar projetos por área",
     "apps": "Apps / Dados",
     "view_project": "Ver projeto",
