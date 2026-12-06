@@ -1,6 +1,6 @@
 "use client"
 
-import React, { createContext, useContext, useState, useEffect } from "react"
+import React, { createContext, useContext, useState } from "react"
 import pt from "../dictionaries/pt.json"
 import en from "../dictionaries/en.json"
 import es from "../dictionaries/es.json"
@@ -27,16 +27,8 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [language, setLanguage] = useState<Language>("pt")
 
-  useEffect(() => {
-    const savedLang = localStorage.getItem("language") as Language
-    if (savedLang && ["pt", "en", "es", "it"].includes(savedLang)) {
-      setLanguage(savedLang)
-    }
-  }, [])
-
-  const handleSetLanguage = (lang: Language) => {
-    setLanguage(lang)
-    localStorage.setItem("language", lang)
+  const handleSetLanguage = (_lang: Language) => {
+    setLanguage("pt")
   }
 
   const t = (key: string) => {

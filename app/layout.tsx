@@ -10,9 +10,9 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Gustavo Dias | Web Designer & Automações com IA',
-  description: 'Portfólio de Gustavo Dias de Oliveira: Web Design, UX/UI, automações com IA, n8n Low-Code e agentes de IA.',
-  keywords: ['web designer', 'UX/UI', 'Figma', 'automação n8n', 'agentes de IA', 'low-code', 'landing page', 'freelancer', 'Praia Grande', 'São Paulo'],
+  title: 'Gustavo Dias | Inteligência de Mercado e Pricing — Automação com IA',
+  description: 'Portfólio de Gustavo Dias de Oliveira: Inteligência de Mercado, Pricing, qualidade de dados e automação com IA e n8n.',
+  keywords: ['inteligência de mercado', 'pricing', 'pesquisa de preços', 'qualidade de dados', 'benchmarking', 'Excel', 'Power BI', 'SQL', 'n8n', 'automação com IA', 'Praia Grande', 'São Paulo'],
   authors: [{ name: 'Gustavo Dias de Oliveira' }],
   creator: 'Gustavo Dias de Oliveira',
   icons: {
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'pt_BR',
     url: 'https://gustavodiasdeoliveira.com',
-    title: 'Gustavo Dias | Web Designer & Automações com IA',
-    description: 'Web Design, UX/UI, automações com IA, n8n Low-Code e agentes de IA.',
+    title: 'Gustavo Dias | Inteligência de Mercado & Automação com IA',
+    description: 'Inteligência de Mercado, pricing, qualidade de dados e automações com IA e n8n.',
     siteName: 'Gustavo Dias',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gustavo Dias | Inteligência de Mercado, Automações IA & Web Designer',
-    description: 'Especialista em Inteligência de Mercado, Automações com IA (n8n) e Web Design.',
+    title: 'Gustavo Dias | Inteligência de Mercado & Automação com IA',
+    description: 'Analista júnior de Inteligência de Mercado, pricing e qualidade de dados; automações com IA e n8n para projetos freelance.',
   },
   robots: {
     index: true,

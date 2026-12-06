@@ -14,9 +14,6 @@ import { useLanguage } from "@/context/LanguageContext"
 
 const languages = [
   { code: "pt", label: "Brasil", flag: "https://flagcdn.com/w40/br.png" },
-  { code: "en", label: "EUA", flag: "https://flagcdn.com/w40/us.png" },
-  { code: "es", label: "Espanhol", flag: "https://flagcdn.com/w40/es.png" },
-  { code: "it", label: "Italiano", flag: "https://flagcdn.com/w40/it.png" },
 ] as const
 
 export function Header() {
@@ -33,6 +30,8 @@ export function Header() {
     { href: "#inicio", label: t("header.home") },
     { href: "#servicos", label: t("header.services") },
     { href: "#projetos", label: t("header.projects") },
+    { href: "#exemplo-dashboard", label: "Dashboard" },
+    { href: "#experiencia", label: "Experiência" },
     { href: "#certificados", label: "Certificados" },
     { href: "#sobre", label: t("header.about") },
     { href: "#contato", label: t("header.contact") },

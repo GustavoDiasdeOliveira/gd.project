@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef } from "react"
-import { BarChart3, Zap, Code2, GitBranch } from "lucide-react"
+import { BarChart3, Zap, Code2, GitBranch, Layout } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 
 const iconMap: Record<string, React.ElementType> = {
@@ -9,6 +9,7 @@ const iconMap: Record<string, React.ElementType> = {
   Zap,
   Code2,
   GitBranch,
+  Layout,
 }
 
 export function Skills() {
@@ -47,7 +48,7 @@ export function Skills() {
           <div className="h-1.5 w-16 sm:w-20 bg-primary rounded-full mx-auto" />
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
           {categories.map((cat: any, index: number) => {
             const Icon = iconMap[cat.icon] || Code2
             return (
