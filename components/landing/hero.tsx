@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Github, Linkedin, MessageCircle, Download, ArrowRight } from "lucide-react"
+import { Boxes, Github, Linkedin, MessageCircle, Download, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { useLanguage } from "@/context/LanguageContext"
@@ -176,10 +176,10 @@ export function Hero() {
               </div>
               <div className="profile-float profile-float-n8n"><img src={`${assetPath}/icons/n8n-color.png`} alt="" /> n8n</div>
               <div className="profile-float profile-float-ai"><img src={`${assetPath}/icons/ai-agent.png`} alt="" /> AI Agents</div>
-              <div className="profile-float profile-float-web"><span className="font-mono text-[10px] font-bold">BI</span> Power BI</div>
-              <div className="profile-float profile-float-code"><span className="font-mono text-[10px] font-bold">SKU</span> Pareamento de produtos</div>
-              <div className="profile-float profile-float-js"><span className="font-mono text-[10px] font-bold">XL</span> Excel & Sheets</div>
-              <div className="profile-float profile-float-react"><span className="font-mono text-[10px] font-bold">SQL</span> PostgreSQL</div>
+              <div className="profile-float profile-float-web"><img src={`${assetPath}/icons/power-bi.png`} alt="" /> Power BI</div>
+              <div className="profile-float profile-float-code"><Boxes aria-hidden="true" className="size-[18px] text-primary" /> Pareamento de produtos</div>
+              <div className="profile-float profile-float-js"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/microsoft-excel/default.svg" alt="" /><img src={`${assetPath}/icons/icons8-google-sheets-48.png`} alt="" /> Excel & Sheets</div>
+              <div className="profile-float profile-float-react"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/postgresql/default.svg" alt="" /> PostgreSQL</div>
 
             </div>
           </div>

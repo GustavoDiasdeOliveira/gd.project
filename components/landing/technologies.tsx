@@ -1,22 +1,30 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { Database, Webhook, type LucideIcon } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 
-const technologies = [
-  { name: "Excel", level: "Planilhas e análise", badge: "XL" },
-  { name: "Google Sheets", level: "Uso profissional", icon: "./icons/icons8-google-sheets-48.png" },
-  { name: "SQL", level: "Consultas e análise", badge: "SQL" },
-  { name: "PostgreSQL", level: "Consultas e dados relacionais", badge: "PG" },
-  { name: "Power BI", level: "Em desenvolvimento", icon: "./icons/power-bi.png" },
-  { name: "Python", level: "Em desenvolvimento", icon: "./icons/icons8-python-48.png" },
-  { name: "n8n", level: "Workflows em produção", icon: "./icons/n8n-color.png" },
-  { name: "APIs REST", level: "Integrações e webhooks", badge: "API" },
-  { name: "Supabase", level: "Integração e dados", badge: "SB" },
+type Technology = {
+  name: string
+  level: string
+  icon: string | LucideIcon
+}
+
+const technologies: Technology[] = [
+  { name: "Excel", level: "Planilhas e análise", icon: "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/microsoft-excel/default.svg" },
+  { name: "Google Sheets", level: "Uso profissional", icon: "/icons/icons8-google-sheets-48.png" },
+  { name: "SQL", level: "Consultas e análise", icon: Database },
+  { name: "PostgreSQL", level: "Consultas e dados relacionais", icon: "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/postgresql/default.svg" },
+  { name: "Power BI", level: "Em desenvolvimento", icon: "/icons/power-bi.png" },
+  { name: "Python", level: "Em desenvolvimento", icon: "/icons/icons8-python-48.png" },
+  { name: "n8n", level: "Workflows em produção", icon: "/icons/n8n-color.png" },
+  { name: "APIs REST", level: "Integrações e webhooks", icon: Webhook },
+  { name: "Supabase", level: "Integração e dados", icon: "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/supabase/default.svg" },
 ]
 
 export function Technologies() {
   const { t } = useLanguage()
+  const assetPath = process.env.NODE_ENV === "production" ? "/gd.project" : ""
   const ref = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -46,15 +54,20 @@ export function Technologies() {
             <div className="tech-carousel flex w-max">
               {[0, 1].map((set) => (
                 <div key={set} className="flex shrink-0 gap-3 pr-3 sm:gap-4 sm:pr-4" aria-hidden={set === 1}>
-                  {technologies.map((tech) => (
-                    <article key={`${set}-${tech.name}`} className="gradient-border group flex w-36 shrink-0 flex-col items-center justify-center gap-2 rounded-xl p-4 text-center transition-transform hover:-translate-y-1 sm:w-40 sm:gap-3 sm:p-5">
-                      <div className="flex size-10 items-center justify-center">
-                        {tech.icon ? <img src={tech.icon} alt="" className="size-9 object-contain" /> : <span aria-hidden="true" className="font-mono text-lg font-bold text-primary">{tech.badge}</span>}
-                      </div>
-                      <h3 className="text-sm font-semibold sm:text-base">{tech.name}</h3>
-                      <p className="text-xs text-muted-foreground">{tech.level}</p>
-                    </article>
-                  ))}
+                  {technologies.map((tech) => {
+                    const Icon = tech.icon
+                    const iconSrc = typeof Icon === "string" ? (Icon.startsWith("http") ? Icon : `${assetPath}${Icon}`) : null
+
+                    return (
+                      <article key={`${set}-${tech.name}`} className="gradient-border group flex w-36 shrink-0 flex-col items-center justify-center gap-2 rounded-xl p-4 text-center transition-transform hover:-translate-y-1 sm:w-40 sm:gap-3 sm:p-5">
+                        <div className="flex size-10 items-center justify-center">
+                          {iconSrc ? <img src={iconSrc} alt="" className="size-9 object-contain" /> : <Icon aria-hidden="true" className="size-8 text-primary" />}
+                        </div>
+                        <h3 className="text-sm font-semibold sm:text-base">{tech.name}</h3>
+                        <p className="text-xs text-muted-foreground">{tech.level}</p>
+                      </article>
+                    )
+                  })}
                 </div>
               ))}
             </div>
