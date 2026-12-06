@@ -567,6 +567,16 @@
   animation-play-state: paused;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .tech-carousel {
+    animation: none;
+  }
+
+  .tech-carousel-window {
+    overflow-x: auto;
+  }
+}
+
 /* Loading Screen */
 @keyframes logo-pulse {
   0%, 100% {

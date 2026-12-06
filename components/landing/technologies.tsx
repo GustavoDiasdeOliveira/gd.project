@@ -39,16 +39,26 @@ export function Technologies() {
           <p className="mt-4 text-base text-muted-foreground">Ferramentas de análise, dados e automação — com níveis descritos de forma transparente.</p>
         </div>
 
-        <div className="fade-in grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
-          {technologies.map((tech) => (
-            <article key={tech.name} className="gradient-border flex min-h-36 flex-col items-center justify-center gap-3 rounded-xl p-4 text-center">
-              <div className="flex size-10 items-center justify-center">
-                {tech.icon ? <img src={tech.icon} alt="" className="size-9 object-contain" /> : <span aria-hidden="true" className="font-mono text-lg font-bold text-primary">{tech.badge}</span>}
-              </div>
-              <h3 className="text-sm font-semibold sm:text-base">{tech.name}</h3>
-              <p className="text-xs text-muted-foreground">{tech.level}</p>
-            </article>
-          ))}
+        <div className="fade-in relative">
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-background to-transparent sm:w-16" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-background to-transparent sm:w-16" />
+          <div className="tech-carousel-window overflow-hidden">
+            <div className="tech-carousel flex w-max">
+              {[0, 1].map((set) => (
+                <div key={set} className="flex shrink-0 gap-3 pr-3 sm:gap-4 sm:pr-4" aria-hidden={set === 1}>
+                  {technologies.map((tech) => (
+                    <article key={`${set}-${tech.name}`} className="gradient-border group flex w-36 shrink-0 flex-col items-center justify-center gap-2 rounded-xl p-4 text-center transition-transform hover:-translate-y-1 sm:w-40 sm:gap-3 sm:p-5">
+                      <div className="flex size-10 items-center justify-center">
+                        {tech.icon ? <img src={tech.icon} alt="" className="size-9 object-contain" /> : <span aria-hidden="true" className="font-mono text-lg font-bold text-primary">{tech.badge}</span>}
+                      </div>
+                      <h3 className="text-sm font-semibold sm:text-base">{tech.name}</h3>
+                      <p className="text-xs text-muted-foreground">{tech.level}</p>
+                    </article>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
