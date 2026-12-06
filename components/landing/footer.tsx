@@ -25,11 +25,6 @@ export function Footer() {
       label: "LinkedIn",
     },
   {
-    href: "https://www.figma.com/@guuh_dias",
-    icon: ({ className }: { className?: string }) => <img src="/icons/icons8-figma-48.png" alt="" className={className} />,
-    label: "Figma",
-  },
-  {
     href: "https://github.com/GustavoDiasdeOliveira",
       icon: Github,
       label: "GitHub",

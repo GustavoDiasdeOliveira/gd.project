@@ -68,9 +68,13 @@ export function Experience() {
                     </div>
                   </div>
 
-                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-pretty mb-4 sm:mb-5">
-                    {item.description}
-                  </p>
+                  {item.bullets ? (
+                    <ul className="mb-4 sm:mb-5 flex flex-col gap-2 text-sm sm:text-base text-muted-foreground leading-relaxed text-pretty">
+                      {item.bullets.map((bullet: string, bulletIndex: number) => <li key={bulletIndex} className="flex gap-2"><span aria-hidden="true" className="text-primary">•</span><span>{bullet}</span></li>)}
+                    </ul>
+                  ) : (
+                    <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-pretty mb-4 sm:mb-5">{item.description}</p>
+                  )}
 
                   <div className="flex flex-wrap gap-1.5 sm:gap-2">
                     {item.tags.map((tag: string, i: number) => (

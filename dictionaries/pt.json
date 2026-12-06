@@ -12,33 +12,34 @@
   "about": {
     "title_part1": "Quem é o",
     "title_highlight": "Gustavo?",
-    "description_1": "Web Designer e desenvolvedor de automações com IA, n8n Low-Code, agentes de IA e interfaces digitais.",
-    "description_2": "Formando em Ciência da Computação (dez/2026) que une web design e automação com IA. Desenho interfaces no Figma e desenvolvo sites responsivos em HTML, CSS e JavaScript, usando GitHub, v0 e Vercel para colocar projetos no ar.\n\nConstruo workflows e agentes de IA em n8n, integrados a sistemas via API e Webhooks, usando LLMs como Claude, GPT e Gemini.",
+    "description_1": "Graduando em Ciência da Computação com experiência em Inteligência de Mercado, pricing, pesquisa competitiva e qualidade de dados.",
+    "description_2": "Atuei na Zukkin com pesquisa e monitoramento de preços, benchmarking, pareamento de SKUs e saneamento de bases de concorrência. Meu foco é apoiar decisões comerciais com dados consistentes, KPIs confiáveis e identificação de anomalias.\n\nNa Mar Brasil, desenvolvo e monitoro automações low-code com n8n, APIs e bancos de dados, além de um painel para acompanhar workflows em produção. Também crio agentes de IA e integrações para projetos freelance.",
     "highlights": [
-      "Web Design, UX/UI e interfaces responsivas",
-      "Desenvolvedor de Automações Low-Code/No-Code (n8n)",
-      "Integração via APIs (Evolution API, Supabase)",
-      "Deploy Docker, VPS e Configuração de Infraestrutura",
-      "Exp. em Suporte TI (Mar Brasil) e Qualidade — Inteligência de Mercado, Pricing & Pesquisa (Zukkin)",
-      "Desenvolvimento Web Frontend (HTML/CSS/JS)"
+      "Inteligência de Mercado, pesquisa competitiva e benchmarking de preços",
+      "Pricing, Índice de Competitividade e KPIs comerciais",
+      "Qualidade de dados: pareamento de SKUs, auditoria e saneamento de bases",
+      "Excel, Google Sheets, SQL e PostgreSQL; Power BI e Python em desenvolvimento",
+      "Automações com IA e n8n para processos e projetos freelance",
+      "APIs REST, Webhooks, Supabase e integração entre sistemas"
     ],
     "cta_cv": "Baixar currículo completo",
     "cv_downloading": "Baixando..."
   },
   "hero": {
-    "badge": "Disponível para oportunidades (Remoto/CLT/Freelancer)",
-    "title_part1": "Web Designer &",
-    "title_highlight": "Automação Inteligente",
+    "badge": "Vagas júnior em Inteligência de Mercado · Freelance em automação com IA",
+    "title_part1": "Inteligência de Mercado",
+    "title_highlight": "& Automação com IA",
     "typing": [
-      "Criando interfaces no Figma",
-      "Desenvolvendo sites responsivos",
-      "Construindo agentes de IA com n8n",
-      "Integrando APIs, Webhooks e CRMs",
-      "Automatizando processos de ponta a ponta"
+      "Analisando preços e concorrência",
+      "Transformando dados em decisões comerciais",
+      "Garantindo qualidade e consistência de dados",
+      "Criando automações low-code com n8n",
+      "Integrando APIs, dados e agentes de IA"
     ],
-    "description": "Web Designer e desenvolvedor de automações com IA, n8n Low-Code e agentes de IA. Crio interfaces, sites responsivos e workflows integrados para transformar ideias em experiências digitais e processos eficientes.",
+    "description": "Analista júnior de Inteligência de Mercado com experiência em pricing, benchmarking e qualidade de dados. Também desenvolvo automações com IA e n8n para projetos freelance e oportunidades júnior.",
     "cta_projects": "Ver meus projetos",
-    "cta_cv": "Download CV",
+    "cta_cv": "Baixar CV Unificado",
+    "cta_cv_mi": "Baixar CV de MI",
     "cv_downloading": "Baixando...",
     "social": "Me encontre:"
   },
@@ -51,28 +52,28 @@
   "services": {
     "title_part1": "Minhas",
     "title_highlight": "Expertises",
-    "subtitle": "Automações inteligentes para processos reais",
-    "most_requested": "Mais procurado",
+    "subtitle": "Inteligência de Mercado como foco principal; automações com IA para projetos freelance e oportunidades júnior.",
+    "most_requested": "Projetos freelance",
     "items": [
       {
+        "title": "Inteligência de Mercado & Pricing",
+        "description": "Pesquisa e monitoramento de preços, análise competitiva, benchmarking, indicadores de competitividade e apoio a decisões comerciais com dados confiáveis.",
+        "cta": "Vamos conversar"
+      },
+      {
         "title": "Automações com IA & n8n",
-        "description": "Criação de AI Agents (chatbot WhatsApp, atendimento, agendamentos) e fluxos automatizados com n8n. Deploy de n8n e Evolution API via Docker.",
+        "description": "Workflows, agentes e chatbots para atendimento, agendamentos e processos operacionais, integrando APIs, bancos de dados, WhatsApp e sistemas corporativos.",
         "cta": "Quero automatizar"
       },
       {
-        "title": "Integração de APIs & Webhooks",
-        "description": "Conexão de sistemas como Google Sheets, Calendar, Supabase, CRMs e sistemas internos e ferramentas de IA (OpenAI, Groq, Gemini) para orquestrar dados.",
+        "title": "Qualidade e Preparação de Dados",
+        "description": "Pareamento de SKUs, auditoria, padronização e saneamento de bases, remoção de duplicidades e identificação de anomalias antes da análise.",
+        "cta": "Quero melhorar meus dados"
+      },
+      {
+        "title": "Integração de APIs & Dados",
+        "description": "Integração de APIs REST, Webhooks, planilhas, bancos de dados e ferramentas de IA para automatizar fluxos e manter informações consistentes.",
         "cta": "Quero integrar sistemas"
-      },
-      {
-        "title": "Web Design & Frontend",
-        "description": "Criação de landing pages responsivas e portfólios com HTML, CSS e JavaScript para captar clientes, focando em usabilidade e performance.",
-        "cta": "Quero um site"
-      },
-      {
-        "title": "UX/UI e Design Responsivo",
-        "description": "Interfaces pensadas no Figma e desenvolvidas com foco em clareza, acessibilidade, responsividade e conversão.",
-        "cta": "Saber mais"
       }
     ]
   },
@@ -83,26 +84,29 @@
   "projects": {
     "title_part1": "Meus",
     "title_highlight": "Projetos",
-    "subtitle": "Projetos reais com n8n, AI Agents, APIs e integrações No-Code.",
+    "subtitle": "Projetos de Inteligência de Mercado, análise de dados e automações com IA.",
     "all": "Todos",
-  "landing": "Landing Pages",
-  "automation": "n8n & IA",
-  "data": "UX/UI",
-  "web": "Web Design",
-  "apps": "Apps / Dados",
+    "landing": "Landing Pages",
+    "automation": "n8n & IA",
+    "data": "UX/UI",
+    "web": "Web Design",
+    "market_intelligence": "Inteligência de Mercado",
+    "filter_aria": "Filtrar projetos por área",
+    "apps": "Apps / Dados",
     "view_project": "Ver projeto",
     "more_projects": "Ver todos os projetos"
   },
   "contact": {
     "title_part1": "Vamos trabalhar",
     "title_highlight": "juntos?",
-    "subtitle": "Estou disponível para oportunidades como Web Designer, UX/UI Designer ou desenvolvedor de Automações com IA e n8n.",
+    "subtitle": "Busco oportunidades júnior em Inteligência de Mercado, Pricing e Qualidade de Dados. Também desenvolvo automações com IA e n8n para projetos freelance.",
     "info": {
-      "email": "WhatsApp",
+      "email": "E-mail",
       "phone": "Telefone",
       "location": "Localização",
       "linkedin": "LinkedIn",
-      "location_value": "Praia Grande – SP (atendimento remoto)"
+      "linkedin_value": "linkedin.com/in/gustavodias-de-oliveira-615073299",
+      "location_value": "Praia Grande, SP — Remoto/Híbrido"
     },
     "form": {
       "name_label": "Nome / Empresa",
@@ -111,9 +115,9 @@
       "email_placeholder": "seu@email.com",
       "service_label": "Tipo de serviço",
       "service_select": "Selecione uma opção",
-      "service_landing": "Landing Page / Web Design",
-      "service_automation": "Automação com IA (n8n)",
-      "service_intelligence": "UX/UI e Web Design",
+      "service_landing": "Inteligência de Mercado / Pricing",
+      "service_automation": "Automação com IA e Agentes no WhatsApp (n8n) — freelance",
+      "service_intelligence": "Qualidade e Análise de Dados",
       "service_other": "Outro",
       "message_label": "Descrição do projeto",
       "message_placeholder": "Descreva sua necessidade, projeto ou proposta...",
@@ -128,25 +132,25 @@
     "title_highlight": "contratar?",
     "steps": [
       {
-        "title": "Foco em Automações",
-        "description": "Especialista em criar fluxos inteligentes com n8n e integrações com IA."
+        "title": "Inteligência de Mercado",
+        "description": "Experiência real com pesquisa competitiva, monitoramento de preços, benchmarking e indicadores de competitividade."
       },
       {
-        "title": "Experiência Real",
-        "description": "Vivência em Qualidade de Dados e Inteligência de Preços pela Zukkin."
+        "title": "Qualidade de Dados",
+        "description": "Pareamento de SKUs, auditoria, padronização e saneamento de bases para análises e decisões comerciais confiáveis."
       },
       {
-        "title": "Automação de Ponta a Ponta",
-        "description": "Da lógica do workflow ao deploy, monitoramento, tratamento de erros e documentação técnica."
+        "title": "Automação com IA como diferencial",
+        "description": "Desenvolvo workflows e agentes com n8n para projetos freelance e também busco oportunidades júnior na área."
       },
       {
-        "title": "Integrações Conectadas",
-        "description": "Conexão de APIs, Webhooks, CRMs, Google Workspace e ferramentas de IA."
+        "title": "Integração e rastreabilidade",
+        "description": "Conecto APIs, bancos de dados e sistemas, monitorando workflows em produção com tratamento de erros e alertas."
       }
     ]
   },
   "footer": {
-    "description": "Web Design · UX/UI · n8n · AI Agents",
+    "description": "Inteligência de Mercado · Pricing · Qualidade de Dados · n8n & IA",
     "quick_links": "Links Rápidos",
     "rights": "Feito com 💻 e ☕",
     "back_to_top": "Voltar ao topo"
@@ -163,29 +167,18 @@
     "title_highlight": "Trajetória",
     "items": [
       {
-        "company": "Mar Brasil",
-        "role": "Estagiário de TI (Suporte & Automações com IA)",
-        "period": "Dez/2025 — Atual",
-        "description": "Criação de workflows (Low-Code) em n8n para otimizar rotinas; integração de APIs/Webhooks; gestão via MaaS360 e sistema Auvo 2.0; suporte técnico a colaboradores e monitoramento em produção.",
-        "tags": [
-          "n8n",
-          "MaaS360",
-          "Auvo",
-          "Suporte TI"
-        ]
+        "company": "Zukkin Inteligência de Preços",
+        "role": "Estagiário de Qualidade e Inteligência de Mercado",
+        "period": "2024 — 2025",
+        "description": "Pesquisei e monitorei preços da concorrência no varejo para análises de pricing e benchmarking. Fiz pareamento de SKUs considerando marca, embalagem e especificações; saneei bases de dados, corrigi inconsistências e identifiquei anomalias de preço e matches incorretos para garantir a confiabilidade dos KPIs e do Índice de Competitividade. Também desenvolvi o ZBOT, chatbot interno em n8n com interface web, para apoiar suporte operacional e onboarding.",
+        "tags": ["Pesquisa de Mercado", "Pricing", "Benchmarking", "Pareamento de SKUs", "Data Quality", "ZBOT / n8n"]
       },
       {
-        "company": "Zukkin — Inteligência de Preços",
-        "role": "Estagiário de Qualidade — Inteligência de Mercado",
-        "period": "2024 — 2025",
-        "description": "Desenvolvimento do ZBOT (chatbot web interno construído do zero) para automatizar suporte e onboarding. Auditoria e validação de dados de concorrência coletados via ZROBOT.",
-        "tags": [
-          "ZBOT",
-          "Auditoria",
-          "HTML/CSS/JS",
-          "n8n",
-          "ZROBOT"
-        ]
+        "company": "Mar Brasil",
+        "role": "Estagiário de TI, Suporte e Automações com IA",
+        "period": "Dez/2025 — Atual",
+        "description": "Crio e mantenho workflows em n8n integrando APIs, bancos de dados, e-mail e sistemas corporativos. Desenvolvi um painel web em Next.js e Firebase para monitorar execuções em produção, com rastreabilidade e alertas automáticos de falha. Também realizo testes e monitoramento dos fluxos, além de apoiar suporte de TI, gestão de dispositivos via IBM MaaS360 e registro de ativos no Auvo 2.0.",
+        "tags": ["n8n", "APIs e Webhooks", "Next.js", "Firebase", "MaaS360", "Auvo 2.0"]
       }
     ]
   },
@@ -248,48 +241,50 @@
     "title_highlight": "Habilidades",
     "categories": [
       {
-        "name": "Low-Code & Workflow Automation",
-        "icon": "Zap",
+        "name": "Inteligência de Mercado & Pricing",
+        "icon": "BarChart3",
         "items": [
-          "n8n",
-          "Webhooks",
-          "Lógica Condicional",
-          "Tratamento de Erros",
-          "APIs REST"
+          "Pesquisa de Mercado",
+          "Análise Competitiva",
+          "Benchmarking de Preços",
+          "Índice de Competitividade",
+          "KPIs Comerciais"
         ]
       },
       {
-        "name": "AI Agents & LLM",
-        "icon": "Bot",
-        "items": [
-          "Groq AI",
-          "OpenAI",
-          "Gemini",
-          "Prompt Engineering",
-          "Chatbots"
-        ]
-      },
-      {
-        "name": "Infra & Deploy",
-        "icon": "Server",
-        "items": [
-          "Docker",
-          "VPS",
-          "Containers n8n",
-          "Evolution API Self-Hosted"
-        ]
-      },
-      {
-        "name": "Web design e front-end",
+        "name": "Qualidade e Análise de Dados",
         "icon": "Code2",
         "items": [
-          "Figma",
-          "Canva",
-          "HTML5 e CSS3",
-          "JavaScript",
-          "GitHub, v0 e Vercel",
-          "v0, Lovable e design responsivo",
-          "Git e GitHub"
+          "Pareamento de SKUs",
+          "Auditoria e Validação",
+          "Saneamento e Padronização",
+          "Detecção de Anomalias",
+          "Excel e Google Sheets",
+          "SQL / PostgreSQL",
+          "Power BI e Python (em desenvolvimento)"
+        ]
+      },
+      {
+        "name": "Automações com IA (freelance e júnior)",
+        "icon": "Zap",
+        "items": [
+          "n8n e sub-workflows",
+          "Agentes de IA e chatbots",
+          "Claude, GPT e Gemini",
+          "APIs REST e Webhooks",
+          "Tratamento de erros e monitoramento"
+        ]
+      },
+      {
+        "name": "Integrações e Operação",
+        "icon": "GitBranch",
+        "items": [
+          "Supabase e Redis",
+          "Google Workspace",
+          "Evolution API e WhatsApp",
+          "Docker e n8n self-hosted",
+          "Documentação de processos",
+          "Suporte de TI e gestão de ativos"
         ]
       }
     ]

@@ -2,12 +2,18 @@
 
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@/components/ui/button"
-import { MessageCircle, Phone, MapPin, Linkedin, Send, CheckCircle } from "lucide-react"
+import { MessageCircle, Phone, MapPin, Linkedin, Send, CheckCircle, Mail } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 
 export function Contact() {
   const { t } = useLanguage()
   const contactInfo = [
+    {
+      icon: Mail,
+      label: "E-mail",
+      value: "gustavodiasdeoliveira72@gmail.com",
+      href: "mailto:gustavodiasdeoliveira72@gmail.com",
+    },
     {
       icon: MessageCircle,
       label: "WhatsApp",
@@ -29,7 +35,7 @@ export function Contact() {
     {
       icon: Linkedin,
       label: t("contact.info.linkedin"),
-      value: "/gustavo-dias-de-oliveira",
+      value: t("contact.info.linkedin_value"),
       href: "https://www.linkedin.com/in/gustavo-dias-de-oliveira-615073299/",
     },
   ]
@@ -118,7 +124,7 @@ export function Contact() {
                       href={item.href}
                       target={item.href.startsWith("http") ? "_blank" : undefined}
                       rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                      className="text-sm sm:text-base font-medium hover:text-primary transition-colors truncate block"
+                      className="break-words text-sm sm:text-base font-medium hover:text-primary transition-colors"
                     >
                       {item.value}
                     </a>
@@ -180,9 +186,9 @@ export function Contact() {
                   className="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-lg sm:rounded-xl bg-muted border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors text-sm sm:text-base"
                 >
                   <option value="">{t("contact.form.service_select")}</option>
-                  <option value="landing-page">{t("contact.form.service_landing")}</option>
-                  <option value="automacao-n8n">{t("contact.form.service_automation")}</option>
-                  <option value="inteligencia-mercado">{t("contact.form.service_intelligence")}</option>
+                  <option value="inteligencia-mercado-pricing">{t("contact.form.service_landing")}</option>
+                  <option value="automacao-ia-whatsapp">{t("contact.form.service_automation")}</option>
+                  <option value="qualidade-analise-dados">{t("contact.form.service_intelligence")}</option>
                   <option value="outro">{t("contact.form.service_other")}</option>
                 </select>
               </div>

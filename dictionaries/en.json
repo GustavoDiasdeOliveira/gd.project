@@ -84,7 +84,10 @@
     "subtitle": "A selection of recent development and automation work.",
     "all": "All",
     "landing": "Landing Pages",
-    "automation": "Automations",
+    "automation": "n8n & AI",
+    "web": "Web Design",
+    "market_intelligence": "Market Intelligence",
+    "filter_aria": "Filter projects",
     "apps": "Apps",
     "view_project": "View project",
     "more_projects": "View all projects"

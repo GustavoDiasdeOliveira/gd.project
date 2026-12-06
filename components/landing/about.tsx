@@ -12,19 +12,17 @@ export function About() {
   const [isDownloading, setIsDownloading] = useState(false)
 
   const handleDownload = () => {
-    if (isDownloading) return;
-    setIsDownloading(true);
-    
-    setTimeout(() => {
-      const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-      const link = document.createElement('a');
-      link.href = `${basePath}/Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx`;
-      link.download = 'Curriculo_Gustavo_WebDesigner_Automacoes_IA.docx';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      setIsDownloading(false);
-    }, 3000);
+    if (isDownloading) return
+    setIsDownloading(true)
+
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || (process.env.NODE_ENV === "production" ? "/gd.project" : "")
+    const link = document.createElement("a")
+    link.href = `${basePath}/Curriculo_Gustavo_Unificado_2026.pdf`
+    link.download = "CV-Gustavo-Unificado.pdf"
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
+    setTimeout(() => setIsDownloading(false), 700)
   }
 
   useEffect(() => {
@@ -67,8 +65,8 @@ export function About() {
 
               {/* Stats floating */}
               <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 glass p-3 sm:p-4 md:p-6 rounded-xl sm:rounded-2xl shadow-xl border border-primary/20 animate-float">
-                <div className="text-xl sm:text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">8°</div>
-                <div className="text-[10px] sm:text-xs md:text-sm text-muted-foreground font-medium">Semestre C.C.</div>
+                <div className="text-xl sm:text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">UNIP</div>
+                <div className="text-[10px] sm:text-xs md:text-sm text-muted-foreground font-medium">Conclusão dez/2026</div>
               </div>
             </div>
           </div>
