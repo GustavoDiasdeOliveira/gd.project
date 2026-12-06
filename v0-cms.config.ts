@@ -9,6 +9,7 @@ export default defineConfig({
         title: z.string().min(1),
         type: z.string().min(1),
         category: z.enum(["n8n-ai", "web-design", "market-intelligence"]),
+        secondaryCategory: z.enum(["n8n-ai", "web-design", "market-intelligence"]).optional(),
         description: fields.textarea(),
         tags: fields.tags(),
         liveUrl: fields.url().optional(),

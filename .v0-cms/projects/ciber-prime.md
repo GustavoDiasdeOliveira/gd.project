@@ -3,12 +3,12 @@ title: Landing Page — Ciber Prime
 type: Landing Page
 category: web-design
 description: >-
-  Landing page corporativa de alta conversão. Portfólio visual de soluções: sites, automação e inteligência de mercado. Design moderno, responsivo, com calls-to-action estratégicos para lead generation.
+  Landing page corporativa responsiva desenvolvida com HTML, CSS e JavaScript. Resultado: [resultado a preencher].
 tags:
   - HTML/CSS/JS
   - Responsivo
   - Design
-  - Lead Gen
+  - Captação de leads
 liveUrl: https://gustavodiasdeoliveira.github.io/ciberprime/
 githubUrl: https://github.com/GustavoDiasdeOliveira/ciberprime
 gradient: primary

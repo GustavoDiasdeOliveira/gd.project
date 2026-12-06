@@ -2,19 +2,20 @@
 title: Painel de Automações — Mar Brasil
 type: Automação Low-Code
 category: n8n-ai
-description: Sistema de monitoramento e controle de inventário de TI com integração entre MaaS360 (MDM), Auvo 2.0 e fluxos n8n. Automatiza a coleta, sincronização e organização de dados operacionais.
+secondaryCategory: market-intelligence
+description: Painel web em Next.js e Firebase para monitorar execuções de workflows n8n em produção, com rastreabilidade e alertas automáticos de erro.
 tags:
   - n8n
   - MaaS360
   - Auvo 2.0
   - Webhooks
-  - Data Pipeline
-  - Production
+  - Fluxo de dados
+  - Em produção
 githubUrl: https://github.com/GustavoDiasdeOliveira/Projetos-N8N
 gradient: brand
-stage: Em desenvolvimento
+stage: Em produção
 image: /automation-it-assets-cover.png
 featured: false
-sortOrder: 6
+sortOrder: 3
 status: published
 ---

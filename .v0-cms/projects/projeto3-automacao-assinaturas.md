@@ -1,8 +1,8 @@
 ---
-title: Projeto3 Automação de Chatbot (Google Calendar + Supabase + AI Agent)
+title: Automação de assinaturas corporativas
 type: Automação & IA
 category: n8n-ai
-description: Sistema completo que automatiza a criação de assinaturas de email corporativas. O usuário acessa um formulário, preenche Nome, Cargo, Telefone, Email e foto empresarial. A automação n8n processa e gera a assinatura formatada automaticamente, enviando via WhatsApp pronta para uso. Economia de tempo e padronização visual garantida.
+description: 'Workflow n8n para criação e envio de assinaturas de e-mail corporativas a partir das informações preenchidas em um formulário. Resultado: [resultado a preencher].'
 tags:
   - n8n
   - Webhooks

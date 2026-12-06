@@ -1,18 +1,19 @@
 ---
-title: Projetos de Inteligência de Mercado
-type: Excel, Power BI & SQL
+title: Zukkin — Auditoria e Qualidade da Pesquisa de Preço
+type: Inteligência de Mercado · Pricing
 category: market-intelligence
 description: >-
-  Área reservada para projetos de Inteligência de Mercado e análise de dados. Em breve: estudos e dashboards com Excel, Power BI, SQL, análise competitiva e pricing.
+  Na Zukkin, eu auditava as pesquisas de preço em campo: Varredura, Master, Pesquisa PP e Encarte, com pareamento de SKU, EAN e detecção de anomalias — e desenvolvi o ZBOT, chatbot interno que guiava os pesquisadores.
 tags:
   - Inteligência de Mercado
-  - Excel
-  - Power BI
-  - SQL
-  - Pricing
+  - Pesquisa de preços
+  - Pareamento de SKU e EAN
+  - Qualidade de dados
+  - Benchmarking
+  - ZBOT · n8n
 gradient: secondary
-stage: Em breve
+stage: Em produção
 featured: false
-sortOrder: 12
+sortOrder: 1
 status: published
 ---

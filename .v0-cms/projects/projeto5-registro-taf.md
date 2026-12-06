@@ -2,7 +2,7 @@
 title: Projeto5 Registro de TAF (Supabase + Telegram)
 type: Automação & Notificação
 category: n8n-ai
-description: Workflow automatizado que dispara cartões digitais personalizados para aniversariantes e novos colaboradores. Integrado com calendários e base de dados, envia via email ou WhatsApp com mensagens customizadas. Aumenta engajamento e humaniza a comunicação interna.
+description: 'Projeto de automação listado no portfólio. Escopo detalhado e resultado: [resultado a preencher].'
 tags:
   - n8n
   - Calendário de Eventos

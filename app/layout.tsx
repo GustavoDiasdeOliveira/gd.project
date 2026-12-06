@@ -10,9 +10,9 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Gustavo Dias | Inteligência de Mercado, Pricing e Automação com IA',
-  description: 'Portfólio de Gustavo Dias de Oliveira: Inteligência de Mercado, pricing, análise de dados com Excel, Power BI e SQL, web design e automações com IA e n8n.',
-  keywords: ['inteligência de mercado', 'pricing', 'pesquisa de mercado', 'qualidade de dados', 'Excel', 'Power BI', 'SQL', 'web design', 'n8n', 'automação com IA', 'APIs', 'Praia Grande', 'São Paulo'],
+  title: 'Gustavo Dias | Inteligência de Mercado e Pricing — Automação com IA',
+  description: 'Portfólio de Gustavo Dias de Oliveira: Inteligência de Mercado, Pricing, qualidade de dados e automação com IA e n8n.',
+  keywords: ['inteligência de mercado', 'pricing', 'pesquisa de preços', 'qualidade de dados', 'benchmarking', 'Excel', 'Power BI', 'SQL', 'n8n', 'automação com IA', 'Praia Grande', 'São Paulo'],
   authors: [{ name: 'Gustavo Dias de Oliveira' }],
   creator: 'Gustavo Dias de Oliveira',
   icons: {

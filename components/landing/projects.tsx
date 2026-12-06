@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react"
 import { Button } from "@/components/ui/button"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
 import { ExternalLink, Github, ArrowRight, Eye } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 
@@ -14,6 +15,7 @@ type Project = {
   title: string
   type: string
   category: ProjectCategory
+  secondaryCategory?: ProjectCategory
   description: string
   tags: string[]
   liveUrl?: string
@@ -30,21 +32,47 @@ const projectGradients: Record<ProjectGradient, string> = {
   brand: "from-primary/80 to-primary",
 }
 
+const projectDetails: Record<string, { problem: string; contribution: string }> = {
+  "inteligencia-de-mercado-em-breve": {
+    problem: "Garantir consistência nas pesquisas de preço em campo para que análises de concorrência e pricing usem dados comparáveis.",
+    contribution: "Auditei Varredura, Master, Pesquisa PP e Encarte; na Pesquisa PP, usei margem de 30%, calculadora PP e evidências com print, planilha e data/hora. Fiz pareamento de SKU e EAN, saneamento de bases e detecção de anomalias. Também desenvolvi o ZBOT, chatbot interno em n8n que guiava os pesquisadores.",
+  },
+  "orca-plus": {
+    problem: "Organizar informações de finanças pessoais em uma aplicação com dados relacionais.",
+    contribution: "Desenvolvi o Orça+ com React e Supabase, incluindo a interface e o banco de dados relacional.",
+  },
+  "painel-automacoes-mar-brasil": {
+    problem: "Acompanhar execuções de workflows n8n em produção e identificar falhas operacionais.",
+    contribution: "Desenvolvi um painel web em Next.js e Firebase para monitoramento das execuções, rastreabilidade e alertas automáticos de erro.",
+  },
+  "projeto2-chatbot-fabi": {
+    problem: "Apoiar o atendimento comercial, a qualificação de leads e a gestão de reservas do Rancho da Praia.",
+    contribution: "Configurei um agente de IA no WhatsApp com n8n e integrações com Evolution API, RD Station, Calendly, Google Calendar, Supabase e Redis.",
+  },
+  "projeto4-automacao-nutricao-thiago": {
+    problem: "Organizar o cadastro de alunos e a entrega de um plano alimentar de sete dias.",
+    contribution: "Criei um agente com n8n que registra dados em Google Sheets, gera o plano e o salva em Google Docs para envio por Gmail, com OpenAI/Gemini.",
+  },
+  "clinica-vita-saude": {
+    problem: "Responder dúvidas de pacientes e apoiar o agendamento pela experiência web da Clínica Vita Saúde.",
+    contribution: "Implementei o agente Sofia em um chat widget, com n8n, Supabase e Google Calendar API.",
+  },
+}
+
 export function Projects({ projects }: { projects: Project[] }) {
   const { t } = useLanguage()
   const assetPath = process.env.NODE_ENV === "production" ? "/gd.project" : ""
   const categories = [
     { value: "all", label: t("projects.all") },
-    { value: "n8n-ai", label: t("projects.automation") },
-    { value: "web-design", label: t("projects.web") },
     { value: "market-intelligence", label: t("projects.market_intelligence") },
+    { value: "n8n-ai", label: t("projects.automation") },
   ]
   const [activeCategory, setActiveCategory] = useState("all")
   const [visibleCount, setVisibleCount] = useState(4)
   const ref = useRef<HTMLDivElement>(null)
 
   const filteredProjects = projects.filter(
-    (project) => activeCategory === "all" || project.category === activeCategory
+    (project) => activeCategory === "all" || project.category === activeCategory || project.secondaryCategory === activeCategory
   )
 
   useEffect(() => {
@@ -91,7 +119,7 @@ export function Projects({ projects }: { projects: Project[] }) {
               onValueChange={(value) => {
                 if (value) {
                   setActiveCategory(value)
-                  setVisibleCount(2)
+                  setVisibleCount(value === "all" ? 4 : projects.filter((project) => project.category === value || project.secondaryCategory === value).length)
                 }
               }}
               variant="outline"
@@ -242,6 +270,37 @@ export function Projects({ projects }: { projects: Project[] }) {
                     </span>
                   ))}
                 </div>
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <Button variant="outline" size="sm" className="mt-5 w-full">Ver detalhes</Button>
+                  </DialogTrigger>
+                  <DialogContent className="max-h-[85vh] max-w-2xl overflow-y-auto">
+                    <DialogHeader>
+                      <DialogTitle>{project.title}</DialogTitle>
+                      <DialogDescription>{project.description}</DialogDescription>
+                    </DialogHeader>
+                    <div className="flex flex-col gap-5 text-sm leading-relaxed">
+                      <section>
+                        <h4 className="mb-1 font-semibold">Problema</h4>
+                        <p className="text-muted-foreground">{projectDetails[project.slug]?.problem ?? project.description}</p>
+                      </section>
+                      <section>
+                        <h4 className="mb-1 font-semibold">O que eu fiz</h4>
+                        <p className="text-muted-foreground">{projectDetails[project.slug]?.contribution ?? project.description}</p>
+                      </section>
+                      <section>
+                        <h4 className="mb-2 font-semibold">Ferramentas</h4>
+                        <div className="flex flex-wrap gap-2">
+                          {project.tags.map((tag) => <span key={tag} className="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">{tag}</span>)}
+                        </div>
+                      </section>
+                      <section>
+                        <h4 className="mb-1 font-semibold">Resultado</h4>
+                        <p className="text-muted-foreground">[resultado a preencher]</p>
+                      </section>
+                    </div>
+                  </DialogContent>
+                </Dialog>
               </div>
             </div>
             )

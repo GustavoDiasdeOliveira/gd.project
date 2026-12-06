@@ -12,7 +12,7 @@ export function Services() {
     { ...servicesData[0], icon: BarChart3, tools: ["Pesquisa de Mercado", "Pricing", "Comparação de preços", "KPIs", "Índice de Competitividade"], badge: "Foco principal" },
     { ...servicesData[1], icon: Zap, tools: ["n8n", "Agentes de IA", "WhatsApp", "APIs", "Webhooks"], badge: t("services.most_requested") },
     { ...servicesData[2], icon: Database, tools: ["Conferência de produtos", "Auditoria", "Padronização", "Saneamento", "Qualidade de dados"], badge: "" },
-    { ...servicesData[3], icon: Workflow, tools: ["APIs REST", "PostgreSQL", "Supabase", "Google Sheets", "Integrações"], badge: "" },
+    { ...servicesData[3], icon: Workflow, tools: [], badge: "" },
   ]
   const ref = useRef<HTMLDivElement>(null)
 

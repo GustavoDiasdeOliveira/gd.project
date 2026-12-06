@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Github, Linkedin, MessageCircle, Download, ArrowRight, Loader2 } from "lucide-react"
+import { Github, Linkedin, MessageCircle, Download, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { useLanguage } from "@/context/LanguageContext"
@@ -14,20 +14,6 @@ export function Hero() {
   const [currentTextIndex, setCurrentTextIndex] = useState(0)
   const [displayText, setDisplayText] = useState("")
   const [isDeleting, setIsDeleting] = useState(false)
-  const [isDownloading, setIsDownloading] = useState(false)
-
-  const handleDownload = () => {
-    if (isDownloading) return
-    setIsDownloading(true)
-
-    const link = document.createElement("a")
-    link.href = `${assetPath}/curriculo-gustavo-unificado.pdf`
-    link.download = "curriculo-gustavo-unificado.pdf"
-    document.body.appendChild(link)
-    link.click()
-    document.body.removeChild(link)
-    setTimeout(() => setIsDownloading(false), 700)
-  }
 
   useEffect(() => {
     const currentFullText = typingTexts[currentTextIndex]
@@ -119,29 +105,17 @@ export function Hero() {
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4">
-              <Button
-                asChild
-                size="lg"
-                className="w-full sm:w-auto bg-primary hover:opacity-90 text-white gap-2"
-              >
-                <Link href="#projetos">
-                  {t("hero.cta_projects")}
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+              <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:opacity-90 text-white gap-2">
+                <Link href="#projetos">{t("hero.cta_projects")}<ArrowRight className="w-4 h-4" /></Link>
               </Button>
-              <Button
-                variant="outline"
-                size="lg"
-                className="w-full sm:w-auto gap-2 border-primary/30 hover:bg-primary/10"
-                onClick={handleDownload}
-                disabled={isDownloading}
-              >
-                {isDownloading ? (
-                  <Loader2 className="w-4 h-4 animate-spin" />
-                ) : (
-                  <Download className="w-4 h-4" />
-                )}
-                {isDownloading ? t("hero.cv_downloading") : t("hero.cta_cv")}
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto gap-2 border-primary/30 hover:bg-primary/10">
+                <a href={`${assetPath}/Curriculo_Gustavo_Inteligencia_de_Mercado.pdf`} download="CV-Gustavo-Inteligencia-de-Mercado.pdf"><Download className="w-4 h-4" />{t("hero.cta_cv_mi")}</a>
+              </Button>
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto gap-2 border-primary/30 hover:bg-primary/10">
+                <a href={`${assetPath}/Curriculo_Gustavo_Unificado_2026.pdf`} download="CV-Gustavo-Unificado.pdf"><Download className="w-4 h-4" />{t("hero.cta_cv")}</a>
+              </Button>
+              <Button asChild variant="ghost" size="lg" className="w-full sm:w-auto gap-2">
+                <a href={`https://wa.me/5513991895950?text=${encodeURIComponent(t("whatsapp.message"))}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="w-4 h-4" />Falar no WhatsApp</a>
               </Button>
             </div>
 

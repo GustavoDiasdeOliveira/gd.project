@@ -3,6 +3,8 @@ import { Hero } from "@/components/landing/hero"
 import { Services } from "@/components/landing/services"
 import { Process } from "@/components/landing/process"
 import { Projects } from "@/components/landing/projects"
+import { MarketDashboard } from "@/components/landing/market-dashboard"
+import { Experience } from "@/components/landing/experience"
 import { Technologies } from "@/components/landing/technologies"
 import { Certificates } from "@/components/landing/certificates"
 import { About } from "@/components/landing/about"
@@ -22,6 +24,7 @@ export default async function LandingPage() {
       title,
       type: data.type,
       category: data.category,
+      secondaryCategory: data.secondaryCategory,
       description: data.description,
       tags: data.tags,
       liveUrl: data.liveUrl,
@@ -40,6 +43,8 @@ export default async function LandingPage() {
       <Services />
       <Process />
       <Projects projects={projects} />
+      <MarketDashboard />
+      <Experience />
       <Technologies />
       <Certificates />
       <About />

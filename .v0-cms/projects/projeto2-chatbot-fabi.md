@@ -1,9 +1,8 @@
 ---
-title: Projeto2 Automação de Chatbot (Supabase + Calendly + AI Agent + Sheets + Wpp)
-type: IA & WhatsApp
+title: Rancho da Praia — Agente de IA no WhatsApp
+type: Agente de IA · Automação
 category: n8n-ai
-description: >-
-  Agente "Fabi" inteligente em produção operando 24/7. Atendimento comercial completo: qualificação de leads, agendamento de eventos, respostas a dúvidas. Integração com Google Calendar, Calendly e Supabase. Self-hosted em Docker com Evolution API. Histórico em Redis e suporte total via WhatsApp.
+description: Agente de IA para atendimento comercial, qualificação de leads e reservas, integrado a ferramentas de agenda e CRM via n8n.
 tags:
   - n8n
   - Evolution API Docker
@@ -11,12 +10,12 @@ tags:
   - Supabase
   - Redis
   - WhatsApp Business
-  - Production
+  - Em produção
 githubUrl: https://github.com/GustavoDiasdeOliveira/Projetos-N8N
 gradient: primary
 stage: Em produção
 image: /automation-chatbot-cover.png
 featured: true
-sortOrder: 5
+sortOrder: 4
 status: published
 ---

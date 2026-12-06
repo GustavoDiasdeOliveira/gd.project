@@ -1,19 +1,19 @@
 ---
 title: Pulso — Marketing Analytics Dashboard
-type: Web Design / Figma
-category: web-design
-description: Dashboard de analytics para marketing criado no Figma, com visão geral de investimentos, impressões, cliques, leads, CPL, canais e funil de conversão.
+type: Dashboard / Figma
+category: market-intelligence
+description: 'Protótipo de dashboard de marketing analytics criado no Figma. Resultado: [resultado a preencher].'
 tags:
   - Figma
-  - UI Design
+  - Design de interface
   - Dashboard
-  - Analytics
+  - Análise de dados
   - UX/UI
 liveUrl: https://image-micro-85954136.figma.site
 gradient: primary
 stage: Em produção
 image: /pulso-dashboard-cover.png
 featured: true
-sortOrder: 1
+sortOrder: 7
 status: published
 ---

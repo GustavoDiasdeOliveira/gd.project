@@ -1,8 +1,8 @@
 ---
 title: ZBOT — Chatbot Interno (Zukkin)
 type: Chatbot & IA
-category: n8n-ai
-description: Chatbot web interno construído do zero para automação de suporte e onboarding. Auxilia novos estagiários com dúvidas sobre processos, varredura de dados e rotinas da empresa. Integrado com n8n para inteligência de mercado.
+category: market-intelligence
+description: ZBOT, chatbot interno em n8n com interface web que guiava pesquisadores nos processos operacionais de pesquisa de preços e onboarding.
 tags:
   - HTML/CSS/JS
   - n8n

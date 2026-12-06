@@ -1,8 +1,8 @@
 ---
-title: Projeto1 Clínica Vita Saude_Web
-type: Web + IA
-category: web-design
-description: Landing page responsiva + chatbot de IA embarcado. Widget de chat que responde dúvidas sobre serviços clínicos e realiza agendamentos em tempo real. Integração com Google Calendar e Supabase para gestão de pacientes.
+title: Sofia — Agente de IA da Clínica Vita Saúde
+type: Agente de IA · Chat web
+category: n8n-ai
+description: Agente embarcado em chat widget para responder dúvidas e apoiar agendamentos, integrado ao Supabase e à Google Calendar API.
 tags:
   - HTML/CSS/JS
   - n8n
@@ -14,6 +14,6 @@ gradient: secondary
 stage: Em produção
 image: /vita-saude-thumb.jpg
 featured: true
-sortOrder: 7
+sortOrder: 6
 status: published
 ---
